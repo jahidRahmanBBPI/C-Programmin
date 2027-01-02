@@ -1,52 +1,28 @@
-// #include<stdio.h>
-// int main(){
-//     for(int i =1; i<=3; i++){
-//         for(int j=1; j<=i; j++){
-//             printf("%d", j);
-//         }
-//     }
-//     return 0;
-// }
+#include<stdio.h>
+int main(){
+    int n;
+    scanf("%d", &n);
+    int a[n];
+    for(int i=0; i<n; i++){
+        scanf("%d", &a[i]);
+    }
+    int x;
+    scanf("%d", &x);
 
-// #include<stdio.h>
-// int main(){
-//     for(int i=1; i<=4; i++){
-//         for(int j=1; j<=i; j++){
-//             printf("*");
-//         }
-//     }
-//     return 0;
-// }
+    int flag = 0;
+    
+    for(int i = 0; i<n-1; i++){
+        for(int j=i+1; j<n; j++){
+            printf("%d %d\n", a[i], a[j]);
+            // if(a[i] + a[j] == x){
+            //     flag = 1;
+            //     printf("YES\n");
+            // }
+        }
+    }
 
-// #include<stdio.h>
-// int main(){
-//     for(int i=1; i<=3; i++){
-//         for(int j=1; j<=3; j++){
-//             printf("%d ", i);
-//         }
-//     }
-//     return 0;
-// }
-
-// #include<stdio.h>
-// int main(){
-//     for(int i=1; i<=5; i+=2){
-//         for(int j=1; j<=i; j++){
-//             printf("*");
-//         }
-//         printf("\n");
-//     }
-//     return 0;
-// }
-
-
-// #include<stdio.h>
-// int main(){
-//     for(int i=3; i>=1; i--){
-//         for(int j=1; j<=i; j++){
-//             printf("*");
-//         }
-//         printf(" ");
-//     }
-//     return 0;
-// }
+    // if(flag == 0){
+    //     printf("NO\n");
+    // }
+    return 0;
+}
